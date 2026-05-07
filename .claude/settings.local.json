@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python C:\\\\Users\\\\H\\\\Documents\\\\CC\\\\pomodoro.py)",
+      "PowerShell(python C:\\\\Users\\\\H\\\\Documents\\\\CC\\\\pomodoro.py 2>&1)",
+      "PowerShell(python -c \"import tkinter; print\\('tkinter OK'\\); root=tkinter.Tk\\(\\); root.title\\('test'\\); print\\('window created'\\); root.destroy\\(\\); print\\('done'\\)\")",
+      "PowerShell(Get-Content *)"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="drag-region"></div>
+    <div class="container">
+      <div class="progress-ring">
+        <svg viewBox="0 0 200 200">
+          <circle class="bg-ring" cx="100" cy="100" r="90"/>
+          <circle class="fg-ring" id="progressRing" cx="100" cy="100" r="90"/>
+        </svg>
+        <div class="timer-display">
+          <span class="time" id="timeDisplay">25:00</span>
+          <span class="mode-label" id="modeLabel">工作</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn btn-primary" id="btnStart">开始</button>
+        <button class="btn" id="btnPause">暂停</button>
+        <button class="btn" id="btnReset">重置</button>
+      </div>
+
+      <div class="mode-switch">
+        <button class="mode-btn active" data-mode="work">工作</button>
+        <button class="mode-btn" data-mode="short-break">短休</button>
+        <button class="mode-btn" data-mode="long-break">长休</button>
+      </div>
+
+      <div class="session-count">
+        已完成 <span id="countDisplay">0</span> 个番茄
+      </div>
+    </div>
+  </div>
+  <script src="timer.js"></script>
+</body>
+</html>
